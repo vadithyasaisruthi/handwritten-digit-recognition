@@ -1,0 +1,2 @@
+Epochs: 3
+Test accuracy: 98.36%
